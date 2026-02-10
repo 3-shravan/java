@@ -75,25 +75,6 @@
   (.txt lines)    (tree/graph)     (Edgar Codd)    (MySQL, PG)    (MongoDB)
 ```
 
-| Era                    | Model                             | Problem it Solved                   | New Problem it Created              |
-| ---------------------- | --------------------------------- | ----------------------------------- | ----------------------------------- |
-| **1950s** Flat Files   | `.txt` with comma-separated lines | First persistent storage            | Slow, fragile, no querying          |
-| **1960s** Hierarchical | Tree structures (IBM IMS)         | Faster navigation                   | Structure change = rewrite all code |
-| **1970** Relational    | Tables + declarative queries      | Data independence from code         | Needed a standard language          |
-| **1970s** SQL          | Structured Query Language         | Universal database language         | Rigid schema, hard to scale         |
-| **2000s** NoSQL        | Documents, key-value, graphs      | Horizontal scaling, flexible schema | No joins, eventual consistency      |
-
-<details>
-<summary>📖 <b>Click for deeper history</b></summary>
-
-**Edgar F. Codd (1970)** — An IBM researcher who proposed the relational model: data stored in simple tables (relations), accessed through a declarative language. You tell the DB _what_ you want, not _how_ to get it. This idea is the foundation of MySQL, PostgreSQL, Oracle — and everything else in this document.
-
-**SEQUEL → SQL** — IBM built SEQUEL (Structured English Query Language) to make Codd's model practical. Later renamed SQL. By the 1990s, every major database vendor adopted it.
-
-**The NoSQL movement** — Google (BigTable), Amazon (DynamoDB), and Facebook needed to scale beyond what single-server SQL could handle. They sacrificed joins and rigid schemas for horizontal scalability. "NoSQL" = "Not Only SQL" — it's a complement, not a replacement.
-
-</details>
-
 ---
 
 ## 3. SQL & CRUD — The Language of Databases
@@ -108,8 +89,6 @@
 | **R**ead   | `SELECT` | `SELECT * FROM students WHERE age > 20;`                   |
 | **U**pdate | `UPDATE` | `UPDATE students SET age = 23 WHERE name = 'Shravan';`     |
 | **D**elete | `DELETE` | `DELETE FROM students WHERE name = 'Shravan';`             |
-
-> 🔑 Every app you'll ever build — raw JDBC, JdbcTemplate, JPA, Spring Data — ultimately performs CRUD. The frameworks just change **how much SQL you write yourself**.
 
 ---
 
